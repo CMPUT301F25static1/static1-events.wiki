@@ -20,7 +20,7 @@
 
 1. [Product Backlog](https://github.com/orgs/CMPUT301F25static1/projects/1)
 2. UI Mockups and Storyboard Sequences
-3. Object-Oriented Analysis
+3. [Object-Oriented Analysis](https://github.com/CMPUT301F25static1/static1-events/wiki/Object%E2%80%90Oriented-Analysis)
 4. Tools
 
 ## 🏆 Milestone 3: Half-way
