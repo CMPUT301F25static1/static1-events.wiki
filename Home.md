@@ -1,6 +1,6 @@
-# Welcome to the static1-events wiki!
+# Welcome to the FishyLottery wiki!
 
-This is the central hub for documentation, design, and progress tracking for the Events Lottery Android application.
+This is the central hub for documentation, design, and progress tracking for the FishyLottery Android application.
 
 ## 📘 Table of Contents
 
