@@ -11,7 +11,83 @@ Each card is listed below in a tabular format:
 
 ## Event
 
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Example          | Example       |
+| Responsibilities                                             | Collaborators |
+| ------------------------------------------------------------ | ------------- |
+| Store information about what it is such as event name, location, time, max entrants, poster, signup deadline | Entrant       |
+| Be updatable by its organizer                                | Organizer     |
+| Associated with an event identifier for QR code scanning     |               |
+
+## Profile
+
+| Responsibilities                                             | Collaborators |
+| ------------------------------------------------------------ | ------------- |
+| Store information such as first name, last name, email, phone number | Entrant       |
+| Associated with a Android device identifier                  | Organizer     |
+| Contains the event history                                   | Admin         |
+|                                                              |               |
+
+## Entrant
+
+| Responsibilities                              | Collaborators |
+| --------------------------------------------- | ------------- |
+| Join or leave a waitlist for an event         | Profile       |
+| Accept or decline invitations for an event    | Event         |
+| Put in personal information to create profile |               |
+| Delete profile                                |               |
+| Opt out of notifications                      |               |
+
+## Notification
+
+| Responsibilities                                             | Collaborators |
+| ------------------------------------------------------------ | ------------- |
+| Store the notification content such as title, message, recipient, and event | Organizer     |
+|                                                              | Event         |
+|                                                              | Admin         |
+|                                                              | Entrant       |
+
+## Admin
+
+| Responsibilities         | Collaborators |
+| ------------------------ | ------------- |
+| View and delete events   | Profile       |
+| View and delete images   | Event         |
+| View and delete profiles | Notification  |
+| View notification logs   |               |
+
+## Organizer
+
+| Responsibilities                                  | Collaborators |
+| ------------------------------------------------- | ------------- |
+| Create and update an event                        | Event         |
+| Send notifications                                | Notification  |
+| Generate a QR code for event                      | Profile       |
+| Export entrants as a CSV                          | Geolocation   |
+| Limit number of entrants optionally to a waitlist |               |
+| Enable or disable geolocation verification        |               |
+| Optionally upload an image poster                 |               |
+| Prompt the system to begin pooling process        |               |
+
+## Geolocation
+
+| Responsibilities                                            | Collaborators |
+| ----------------------------------------------------------- | ------------- |
+| Store the information about the location of a user's device | Event         |
+
+## PoolingSystem
+
+| Responsibilities                                             | Collaborators |
+| ------------------------------------------------------------ | ------------- |
+| Randomly select entrants from a waitlist                     | Entrant       |
+| Draw replacement applicant for canceled entrants upon request | Organizer     |
+|                                                              | Waitlist      |
+
+## Waitlist
+
+| Responsibilities                            | Collaborators |
+| ------------------------------------------- | ------------- |
+| Stores the list of entrants on the waitlist | Event         |
+|                                             | Entrant       |
+|                                             | PoolingSystem |
+
+
 
