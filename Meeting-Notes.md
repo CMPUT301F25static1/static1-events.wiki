@@ -1,0 +1,3 @@
+# 📝 Meeting Notes
+
+- [October 18, 2025](https://github.com/CMPUT301F25static1/static1-events/wiki/Meeting-Minutes:-Oct-18,-2025)
