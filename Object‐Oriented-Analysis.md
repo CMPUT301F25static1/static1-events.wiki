@@ -32,7 +32,7 @@ Each card is listed below in a tabular format:
 | --------------------------------------------- | ------------- |
 | Join or leave a waitlist for an event         | Profile       |
 | Accept or decline invitations for an event    | Event         |
-| Put in personal information to create profile |               |
+| Put in personal information to create profile | Waitlist             |
 | Delete profile                                |               |
 | Opt out of notifications                      |               |
 
