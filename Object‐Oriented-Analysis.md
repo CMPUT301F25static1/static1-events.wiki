@@ -71,7 +71,8 @@ Each card is listed below in a tabular format:
 | Responsibilities                                            | Collaborators |
 | ----------------------------------------------------------- | ------------- |
 | Store the information about the location of a user's device | Event         |
-|                                                             | Device        |
+|                                                             | Device 
+       |                                                        Profile
 
 ## PoolingSystem
 
