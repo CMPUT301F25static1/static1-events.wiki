@@ -72,7 +72,7 @@ Each card is listed below in a tabular format:
 | ----------------------------------------------------------- | ------------- |
 | Store the information about the location of a user's device | Event         |
 |                                                             | Device 
-       |                                                        Profile
+|                                                             | Profile       | 
 
 ## PoolingSystem
 
