@@ -15,7 +15,7 @@ Each card is listed below in a tabular format:
 | ------------------------------------------------------------ | ------------- |
 | Store information about what it is such as event name, location, time, max entrants, poster, signup deadline | Entrant       |
 | Be updatable by its organizer                                | Organizer     |
-| Associated with an event identifier for QR code scanning     |               |
+| Associated with an event identifier for QR code scanning     | Admin         |
 
 ## Profile
 
