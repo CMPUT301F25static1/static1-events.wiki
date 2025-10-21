@@ -97,5 +97,33 @@ Each card is listed below in a tabular format:
 | Provide the Android device identifier       | Event         |
 | Provide the geolocation of the device       | Geolocation   |
 
+## EventsDatabaseConnector
+
+| Responsibilities                            | Collaborators |
+| ------------------------------------------- | ------------- |
+| Update, delete and fetch data relating to Events | Events           |               
+
+## NotificationsDatabaseConnector
+
+| Responsibilities                            | Collaborators |
+| ------------------------------------------- | ------------- |
+| Update, delete and fetch data relating to Notifications in real time | Notification     |
+
+
+## ------DatabaseConnector
+
+| Responsibilities                            | Collaborators |
+| ------------------------------------------- | ------------- |
+|                                             |               |
+
+## -----
+
+| Responsibilities                            | Collaborators |
+| ------------------------------------------- | ------------- |
+|                                             |               |
+
+
+
+
 
 
