@@ -16,6 +16,7 @@ Each card is listed below in a tabular format:
 | Store information about what it is such as event name, location, time, max entrants, poster, signup deadline | Entrant       |
 | Be updatable by its organizer                                | Organizer     |
 | Associated with an event identifier for QR code scanning     | Admin         |
+|                                                              | EventsDatabaseCollector |
 
 ## Profile
 
@@ -24,6 +25,7 @@ Each card is listed below in a tabular format:
 | Store information such as first name, last name, email, phone number | Entrant       |
 | Associated with a Android device identifier                  | Organizer     |
 | Contains the event history                                   | Admin         |
+|                                                              | ProfileDatabaseCollector |
 
 ## Entrant
 
@@ -43,6 +45,7 @@ Each card is listed below in a tabular format:
 | Don't display for entrants who have disabled notifications   | Event         |
 |                                                              | Admin         |
 |                                                              | Entrant       |
+|                                                              | NotificatonsDatabaseCollector |
 
 ## Admin
 
@@ -110,17 +113,19 @@ Each card is listed below in a tabular format:
 | Update, delete and fetch data relating to Notifications in real time | Notification     |
 
 
-## ------DatabaseConnector
+## ProfilesDatabaseConnector
 
 | Responsibilities                            | Collaborators |
 | ------------------------------------------- | ------------- |
-|                                             |               |
+| Update, delete and fetch data relating to profiles  | Profiles          |
 
-## -----
+## EventsCollection
 
 | Responsibilities                            | Collaborators |
 | ------------------------------------------- | ------------- |
-|                                             |               |
+| Stores a list of events                     | Event         |
+| Sort, filter and search through events list according to set criteria | EventsDatabaseCollection | 
+
 
 
 
