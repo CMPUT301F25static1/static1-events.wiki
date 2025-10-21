@@ -24,7 +24,6 @@ Each card is listed below in a tabular format:
 | Store information such as first name, last name, email, phone number | Entrant       |
 | Associated with a Android device identifier                  | Organizer     |
 | Contains the event history                                   | Admin         |
-|                                                              |               |
 
 ## Entrant
 
@@ -32,7 +31,7 @@ Each card is listed below in a tabular format:
 | --------------------------------------------- | ------------- |
 | Join or leave a waitlist for an event         | Profile       |
 | Accept or decline invitations for an event    | Event         |
-| Put in personal information to create profile | Waitlist             |
+| Put in personal information to create profile | Waitlist      |
 | Delete profile                                |               |
 | Opt out of notifications                      |               |
 
@@ -41,7 +40,7 @@ Each card is listed below in a tabular format:
 | Responsibilities                                             | Collaborators |
 | ------------------------------------------------------------ | ------------- |
 | Store the notification content such as title, message, recipient, and event | Organizer     |
-|                                                              | Event         |
+| Don't display for entrants who have disabled notifications   | Event         |
 |                                                              | Admin         |
 |                                                              | Entrant       |
 
@@ -52,7 +51,7 @@ Each card is listed below in a tabular format:
 | View and delete events   | Profile       |
 | View and delete images   | Event         |
 | View and delete profiles | Notification  |
-| View notification logs   |               |
+| View notification logs   | Organizer     |
 
 ## Organizer
 
@@ -88,6 +87,13 @@ Each card is listed below in a tabular format:
 | Stores the list of entrants on the waitlist | Event         |
 |                                             | Entrant       |
 |                                             | PoolingSystem |
+
+## Device
+
+| Responsibilities                            | Collaborators |
+| ------------------------------------------- | ------------- |
+| Provide the Android device identifier       | Event         |
+| Provide the geolocation of the device       | Geolocation   |
 
 
 
