@@ -12,7 +12,7 @@
 
 ## 🏆 Milestone 2: Preparation
 
-**Status:** 🚧 In Progress
+**Status:** ✅ Completed
 
 **Deadline:** October 21, 2025 | 5pm
 
@@ -25,7 +25,7 @@
 
 ## 🏆 Milestone 3: Half-way
 
-**Status:** 🗓️ Planned
+**Status:** 🚧 In Progress
 
 **Deadline:** November 7, 2025 | 5pm
 
