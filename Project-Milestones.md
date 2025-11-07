@@ -35,9 +35,9 @@
 2. Code Base of Prototype
 3. Code Documentation
 4. Test Cases
-5. Object-Oriented Design
+5. [Object-Oriented Design](https://github.com/CMPUT301F25static1/static1-events/wiki/Object%E2%80%90Oriented-Design)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F25static1/projects/1)
-7. User Interface Mockups and Storyboard Sequences
+7. [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F25static1/static1-events/wiki/Storyboard)
 8. Sprint Planning and Reviews
 9. Demonstration
 10. Tools
