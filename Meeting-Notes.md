@@ -2,3 +2,4 @@
 
 - [October 18, 2025](https://github.com/CMPUT301F25static1/static1-events/wiki/Meeting-Minutes:-Oct-18,-2025)
 - [November 3, 2025](https://github.com/CMPUT301F25static1/static1-events/wiki/Meeting-Minutes:-Nov-3,-2025)
+- [November 19, 2025](https://github.com/CMPUT301F25static1/static1-events/wiki/Meeting-Minutes:-Nov-19,-2025)
