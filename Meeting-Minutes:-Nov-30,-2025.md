@@ -1,5 +1,3 @@
-# Meeting Minutes: Nov 30, 2025
-
 **Date**: 2025-11-30\
 **Time**: 3:00 PM\
 **Location**: LAW\
