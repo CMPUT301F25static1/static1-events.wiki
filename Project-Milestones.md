@@ -25,7 +25,7 @@
 
 ## 🏆 Milestone 3: Half-way
 
-**Status:** 🚧 In Progress
+**Status:** ✅ Completed
 
 **Deadline:** November 7, 2025 | 5pm
 
@@ -44,7 +44,7 @@
 
 ## 🏆 Milestone 4: Final
 
-**Status:** 🗓️ Planned
+**Status:** ✅ Completed
 
 **Deadline:** December 1, 2025 | 5pm
 
@@ -54,7 +54,7 @@
 2. Code Base of Prototype
 3. Code Documentation
 4. Test Cases
-5. Object-Oriented Design
+5. [Object-Oriented Design](https://github.com/CMPUT301F25static1/static1-events/wiki/Object%E2%80%90Oriented-Design)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F25static1/projects/1)
 
 
