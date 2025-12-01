@@ -4,4 +4,5 @@ Here is the UML diagrams for the entire Android application as part 3 milestone.
 
 
 
-<img width="12500" height="750" alt="uml class diagram update" src="https://github.com/user-attachments/assets/644c1ae3-ed6c-4338-becb-0c086574056e" />
+
+<img width="3720" height="1540" alt="pp4uml1" src="https://github.com/user-attachments/assets/6716355b-ef6a-426d-a6d0-37025407a7e0" />
