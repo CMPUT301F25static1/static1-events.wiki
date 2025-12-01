@@ -1,6 +1,8 @@
 # UML Diagrams
 
-Here is the UML diagrams for the entire Android application as part 3 milestone. Note that does not include every class, many Fragments were omitted due to redundant code that does not have any significant methods but is still required for Java.  
+Here is the UML diagrams for the entire Android application as part 4 milestone. Note that does not include every class, many Fragments were omitted due to redundant code that does not have any significant methods but is still required for Java.  
+
+(a few relationships are not displayed perfectly because PlantUML struggles with this many classes but it should be mostly accurate0 
 
 
 
